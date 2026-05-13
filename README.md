@@ -1,1 +1,1 @@
-# sat-_veri_analizi
+# satış-_veri_analizi
